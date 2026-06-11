@@ -166,6 +166,18 @@
           "sortOrder": "descending",
           "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemNorthwindProducts"
         }
+      },
+      "Sales-Orders": {
+        "model": "sepmra_so_ana",
+        "template": "sap.ovp.cards.table",
+        "settings": {
+          "title": "{{salesOrders}}",
+          "subTitle": "{{salesOrdersDescription}}",
+          "entitySet": "SEPMRA_C_ALP_SalesOrder",
+          "listFlavor": "standard",
+          "listType": "extended",
+          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemSalesOrders"
+        }
       }
     }
   },

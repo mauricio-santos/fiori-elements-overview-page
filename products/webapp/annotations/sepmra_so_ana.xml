@@ -18,6 +18,7 @@
     <edmx:DataServices>
         <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local">
 
+            <!-- ========================== PRODUCTS ========================== -->
             <Annotations Target="SAP.SEPMRA_C_ALP_ProductType">
 
                 <!-- ################### HEADER INFO ################### -->
@@ -87,6 +88,39 @@
                             </Collection>
                         </PropertyValue>
                     </Record>
+                </Annotation>
+
+            </Annotations>
+
+            <!-- ========================== SALES ORDER ========================== -->
+            <Annotations Target="SAP.SEPMRA_C_ALP_SalesOrderType">
+
+                <!-- ################### HEADER INFO ################### -->
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>salesOrder}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>salesOrders}"/>
+                    </Record>
+                </Annotation>
+
+                <!-- ################### LINE ITEM ################### -->
+                <Annotation Term="UI.LineItem" Qualifier="LineItemSalesOrders">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>company}"/>
+                            <PropertyValue Property="Value" Path="to_Customer/CompanyName"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>salesOrder}"/>
+                            <PropertyValue Property="Value" Path="SalesOrder"/>
+                        </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>status}"/>
+                            <PropertyValue Property="Value" Path="SalesOrderOverallStatus"/>
+                        </Record>
+                    </Collection>
                 </Annotation>
 
             </Annotations>
