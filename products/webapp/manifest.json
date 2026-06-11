@@ -23,7 +23,7 @@
           "annotations": [
             "sepmra_so_ana"
           ],
-          "localUri": "localService/mainService/metadata.xml",
+          "localUri": "localService/sepmra_so_ana/metadata.xml",
           "odataVersion": "2.0"
         }
       },
@@ -32,6 +32,24 @@
         "uri": "annotations/sepmra_so_ana.xml",
         "settings": {
           "localUri": "annotations/sepmra_so_ana.xml"
+        }
+      },
+      "NORTHWIND": {
+        "uri": "/v2/northwind/northwind.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [
+            "northwind"
+          ],
+          "localUri": "localService/northwind/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      },
+      "northwind": {
+        "type": "ODataAnnotation",
+        "uri": "annotations/northwind.xml",
+        "settings": {
+          "localUri": "annotations/northwind.xml"
         }
       }
     }
@@ -80,6 +98,10 @@
           "bundleName": "products.i18n.i18n"
         }
       },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      },
       "sepmra_so_ana": {
         "dataSource": "SEPMRA_SO_ANA",
         "preload": true,
@@ -92,9 +114,10 @@
           }
         }
       },
-      "@i18n": {
-        "type": "sap.ui.model.resource.ResourceModel",
-        "uri": "i18n/i18n.properties"
+      "northwind": {
+        "dataSource": "NORTHWIND",
+        "preload": true,
+        "settings": {}
       }
     },
     "resources": {

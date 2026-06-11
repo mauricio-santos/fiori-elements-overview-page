@@ -19,6 +19,9 @@ server:
           - path: /sap
             url: http://s4h22.sap4practice.com:8007
             destination: S4HANA22_LOGALI
+          - path: /v2/northwind/northwind.svc/
+            url: https://services.odata.org/
+            destination: Northwind
     - name: fiori-tools-appreload
       afterMiddleware: compression
       configuration:
