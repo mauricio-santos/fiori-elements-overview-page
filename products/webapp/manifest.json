@@ -111,7 +111,8 @@
           "refreshAfterChange": false,
           "metadataUrlParams": {
             "sap-value-list": "none"
-          }
+          },
+          "useBatch": false
         }
       },
       "northwind": {
@@ -135,7 +136,22 @@
     "containerLayout": "resizable",
     "enableLiveFilter": true,
     "considerAnalyticalParameters": false,
-    "cards": {}
+    "cards": {
+      "Products-SO": {
+        "model": "sepmra_so_ana",
+        "template": "sap.ovp.cards.list",
+        "settings": {
+          "title": "{{Products}}",
+          "subTitle": "{{salesOrders}}",
+          "entitySet": "SEPMRA_C_ALP_Product",
+          "listFlavor": "standard",
+          "listType": "extended",
+          "sortBy": "Price",
+          "sortOrder": "descending",
+          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemProducts"
+        }
+      }
+    }
   },
   "sap.fiori": {
     "registrationIds": [],
