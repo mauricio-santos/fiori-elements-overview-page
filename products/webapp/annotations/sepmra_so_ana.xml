@@ -123,6 +123,29 @@
                     </Collection>
                 </Annotation>
 
+                <!-- ################### SELECTION VARIANT ################### -->
+                <Annotation Term="UI.SelectionVariant" Qualifier="SelectionVariantSalesOrder">
+                    <Record Type="UI.SelectionVariantType">
+                        <PropertyValue Property="SelectOptions">
+                            <Collection>
+                                <Record Type="UI.SelectOptionType">
+                                    <PropertyValue Property="PropertyName" PropertyPath="SalesOrderOverallStatus"/>
+
+                                    <PropertyValue Property="Ranges">
+                                        <Collection>
+                                            <Record Type="UI.SelectionRangeType">
+                                                <PropertyValue Property="Sign" EnumMember="UI.SelectionRangeSignType/I"/>
+                                                <PropertyValue Property="Option" EnumMember="UI.SelectionRangeOptionType/EQ"/>
+                                                <PropertyValue Property="Low" String="D"/> <!-- D = Delivery Sales Orders -->
+                                            </Record>
+                                        </Collection>
+                                    </PropertyValue>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
             </Annotations>
         
         </Schema>

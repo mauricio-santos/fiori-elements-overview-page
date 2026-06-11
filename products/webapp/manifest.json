@@ -176,7 +176,8 @@
           "entitySet": "SEPMRA_C_ALP_SalesOrder",
           "listFlavor": "standard",
           "listType": "extended",
-          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemSalesOrders"
+          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemSalesOrders",
+          "selectionAnnotationPath": "com.sap.vocabularies.UI.v1.SelectionVariant#SelectionVariantSalesOrder"
         }
       }
     }
