@@ -18,6 +18,36 @@
     <edmx:DataServices>
         <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local_2">
         
+            <Annotations Target="northwind.Product">
+
+                <!-- ################### HEADER INFO ################### -->
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>product}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>products}"/>
+                    </Record>
+                </Annotation>
+
+                <!-- ################### LINE ITEM ################### -->
+                <Annotation Term="UI.LineItem" Qualifier="LineItemNorthwindProducts">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>category}"/>
+                            <PropertyValue Property="Value" Path="Category/CategoryName"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>productName}"/>
+                            <PropertyValue Property="Value" Path="ProductName"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>price}"/>
+                            <PropertyValue Property="Value" Path="UnitPrice"/>
+                        </Record> 
+                    </Collection>
+                </Annotation>
+
+            </Annotations>
+
         </Schema>
     </edmx:DataServices>
 </edmx:Edmx>

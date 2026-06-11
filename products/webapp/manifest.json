@@ -152,6 +152,20 @@
           "dataPointAnnotationPath": "com.sap.vocabularies.UI.v1.DataPoint#DataPointPrice",
           "selectionAnnotationPath": "com.sap.vocabularies.UI.v1.SelectionVariant#SelectionVariantPrice"
         }
+      },
+      "Products-NW": {
+        "model": "northwind",
+        "template": "sap.ovp.cards.list",
+        "settings": {
+          "title": "{{Products}}",
+          "subTitle": "{{northWindProducts}}",
+          "entitySet": "Products",
+          "listFlavor": "standard",
+          "listType": "extended",
+          "sortBy": "UnitPrice",
+          "sortOrder": "descending",
+          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemNorthwindProducts"
+        }
       }
     }
   },
