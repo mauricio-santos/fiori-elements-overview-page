@@ -48,6 +48,23 @@
                         </Record>
                     </Collection>
                 </Annotation>
+
+                <!-- ################### DATA POINT ################### -->
+                <Annotation Term="UI.DataPoint" Qualifier="DataPointPrice">
+                    <Record Type="UI.DataPointType">
+                        <PropertyValue Property="Value" Path="Price"/>
+                        <PropertyValue Property="MaximumValue" Decimal="100000"/>
+
+                        <PropertyValue Property="CriticalityCalculation">
+                            <Record Type="UI.CriticalityCalculationType">
+                                <PropertyValue Property="ImprovementDirection" EnumMember="UI.ImprovementDirectionType/Maximize"/>
+                                <PropertyValue Property="DeviationRangeLowValue" Decimal="1000"/>
+                                <PropertyValue Property="ToleranceRangeLowValue" Decimal="10000"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
             </Annotations>
         
         </Schema>

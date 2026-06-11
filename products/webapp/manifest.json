@@ -148,7 +148,8 @@
           "listType": "extended",
           "sortBy": "Price",
           "sortOrder": "descending",
-          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemProducts"
+          "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemProducts",
+          "dataPointAnnotationPath": "com.sap.vocabularies.UI.v1.DataPoint#DataPointPrice"
         }
       }
     }
