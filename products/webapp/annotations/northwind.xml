@@ -39,11 +39,19 @@
                             <PropertyValue Property="Label" String="{@i18n>productName}"/>
                             <PropertyValue Property="Value" Path="ProductName"/>
                         </Record>
-                        <Record Type="UI.DataField">
+                        <Record Type="UI.DataFieldForAnnotation">
                             <PropertyValue Property="Label" String="{@i18n>price}"/>
-                            <PropertyValue Property="Value" Path="UnitPrice"/>
-                        </Record> 
+                            <PropertyValue Property="Target" AnnotationPath="@UI.DataPoint#DataPointPrice"/>
+                        </Record>
                     </Collection>
+                </Annotation>
+
+                <!-- ################### DATAPOINT (price) ################### -->
+                <Annotation Term="UI.DataPoint" Qualifier="DataPointPrice">
+                    <Record Type="UI.DataPointType">
+                        <PropertyValue Property="Value" Path="UnitPrice"/>
+                        <PropertyValue Property="MaximumValue" Decimal="264"/>
+                    </Record>
                 </Annotation>
 
             </Annotations>

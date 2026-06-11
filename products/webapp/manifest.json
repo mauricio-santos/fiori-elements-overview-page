@@ -160,7 +160,7 @@
           "title": "{{Products}}",
           "subTitle": "{{northWindProducts}}",
           "entitySet": "Products",
-          "listFlavor": "standard",
+          "listFlavor": "bar",
           "listType": "extended",
           "sortBy": "UnitPrice",
           "sortOrder": "descending",
