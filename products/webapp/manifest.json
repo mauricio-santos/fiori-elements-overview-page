@@ -16,30 +16,22 @@
       "toolsId": "430aa914-c28a-4b69-9e86-bccb93a37330"
     },
     "dataSources": {
-      "SEPMRA_SO_ANA_ANNO_MDL": {
-        "uri": "/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Annotations(TechnicalName='SEPMRA_SO_ANA_ANNO_MDL',Version='0001')/$value/",
-        "type": "ODataAnnotation",
-        "settings": {
-          "localUri": "localService/mainService/SEPMRA_SO_ANA_ANNO_MDL.xml"
-        }
-      },
-      "annotation": {
-        "type": "ODataAnnotation",
-        "uri": "annotations/annotation.xml",
-        "settings": {
-          "localUri": "annotations/annotation.xml"
-        }
-      },
-      "mainService": {
+      "SEPMRA_SO_ANA": {
         "uri": "/sap/opu/odata/sap/SEPMRA_SO_ANA/",
         "type": "OData",
         "settings": {
           "annotations": [
-            "SEPMRA_SO_ANA_ANNO_MDL",
-            "annotation"
+            "sepmra_so_ana"
           ],
           "localUri": "localService/mainService/metadata.xml",
           "odataVersion": "2.0"
+        }
+      },
+      "sepmra_so_ana": {
+        "type": "ODataAnnotation",
+        "uri": "annotations/sepmra_so_ana.xml",
+        "settings": {
+          "localUri": "annotations/sepmra_so_ana.xml"
         }
       }
     }
@@ -88,8 +80,8 @@
           "bundleName": "products.i18n.i18n"
         }
       },
-      "mainModel": {
-        "dataSource": "mainService",
+      "sepmra_so_ana": {
+        "dataSource": "SEPMRA_SO_ANA",
         "preload": true,
         "settings": {
           "defaultBindingMode": "TwoWay",
@@ -115,7 +107,7 @@
     }
   },
   "sap.ovp": {
-    "globalFilterModel": "mainModel",
+    "globalFilterModel": "sepmra_so_ana",
     "globalFilterEntitySet": "SEPMRA_C_ALP_Product",
     "containerLayout": "resizable",
     "enableLiveFilter": true,
