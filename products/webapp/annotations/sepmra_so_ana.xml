@@ -278,6 +278,50 @@
                     </Record>
                 </Annotation>
             </Annotations>
+
+            <!-- ========================== SALES ITEMS ========================== -->
+            <Annotations Target="SAP.SEPMRA_C_ALP_SlsOrdItemCubeType">
+
+                <!-- ################### CHART ################### -->
+                <Annotation Term="UI.Chart" Qualifier="ChartSalesItems">
+                    <Record Type="UI.ChartDefinitionType">
+                        <PropertyValue Property="ChartType" EnumMember="UI.ChartType/Line"/>
+
+                        <!-- Dimensions -->
+                        <PropertyValue Property="Dimensions">
+                            <Collection>
+                                <PropertyPath>DeliveryCalendarMonth</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+
+                        <PropertyValue Property="DimensionAttributes">
+                            <Collection>
+                                <Record Type="UI.ChartDimensionAttributeType">
+                                    <PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/>
+                                    <PropertyValue Property="Dimension" PropertyPath="DeliveryCalendarMonth"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+
+                        <!-- Measures -->
+                        <PropertyValue Property="Measures">
+                            <Collection>
+                                <PropertyPath>NetProductPrice</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+
+                        <PropertyValue Property="MeasureAttributes">
+                            <Collection>
+                                <Record Type="UI.ChartMeasureAttributeType">
+                                    <PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/>
+
+                                    <PropertyValue Property="Measure" PropertyPath="NetProductPrice"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
         
         </Schema>
     </edmx:DataServices>

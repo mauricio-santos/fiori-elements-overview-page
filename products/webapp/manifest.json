@@ -204,6 +204,16 @@
           "sortOrder": "descending",
           "headerAnnotationPath": "com.sap.vocabularies.UI.v1.HeaderInfo#HeaderInfoCustomer"
         }
+      },
+      "SalesItems": {
+        "model": "sepmra_so_ana",
+        "template": "sap.ovp.cards.charts.analytical",
+        "settings": {
+          "title": "{{salesItemsCardTitle}}",
+          "subTitle": "{{salesItemsDecription}}",
+          "entitySet": "SEPMRA_C_ALP_SlsOrdItemCube",
+          "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#ChartSalesItems"
+        }
       }
     }
   },
