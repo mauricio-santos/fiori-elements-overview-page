@@ -175,6 +175,50 @@
                     </Record>
                 </Annotation>
 
+                <!-- ################### FIELD GROUP ################### -->
+                <Annotation Term="UI.FieldGroup">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>firstName}"/>
+                                    <PropertyValue Property="Value" Path="FirstName"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>lastName}"/>
+                                    <PropertyValue Property="Value" Path="LastName"/>
+                                </Record>
+
+                                 <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>email}"/>
+                                    <PropertyValue Property="Value" Path="EmailAddress"/>
+                                </Record>
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>phoneNumber}"/>
+                                    <PropertyValue Property="Value" Path="PhoneNumber"/>
+                                </Record> 
+
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="{@i18n>mobilePhoneNumber}"/>
+                                    <PropertyValue Property="Value" Path="MobilePhoneNumber"/>
+                                </Record> 
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+
+                <!-- ################### FACETS ################### -->
+                <Annotation Term="UI.Facets">
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <Annotation Term="UI.IsSummary"/> <!-- This facet will be shown in the Quick View Card  -->
+                            <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+
             </Annotations>
         
         </Schema>

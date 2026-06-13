@@ -186,7 +186,10 @@
         "settings": {
           "title": "{{usersCardTitle}}",
           "subTitle": "{{usersDescription}}",
-          "entitySet": "SEPMRA_C_ALP_User"
+          "entitySet": "SEPMRA_C_ALP_User",
+          "objectStreamCardsSettings": {
+						"annotationPath": "com.sap.vocabularies.UI.v1.Facets"
+					}
         }
       }
     }
