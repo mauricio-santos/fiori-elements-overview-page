@@ -220,6 +220,35 @@
                 </Annotation>
 
             </Annotations>
+
+            <!-- ========================== CUSTOMER ========================== -->
+            <Annotations Target="SAP.SEPMRA_C_ALP_CustomerType">
+
+                <!-- ################### HEADER INFO ################### -->
+                <Annotation Term="UI.HeaderInfo" Qualifier="HeaderInfoCustomer">
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>customer}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>customers}"/>
+
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Label" String="{@i18n>companyName}"/>
+                                <PropertyValue Property="Value" Path="CompanyName"/>
+                            </Record>
+                        </PropertyValue>
+
+                        <PropertyValue Property="Description">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Label" String="{@i18n>customer}"/>
+                                <PropertyValue Property="Value" Path="Customer"/>
+                            </Record>
+                        </PropertyValue>
+
+                        <PropertyValue Property="ImageUrl" String="sap-icon://customer"/>
+                    </Record>
+                </Annotation>
+
+            </Annotations>
         
         </Schema>
     </edmx:DataServices>
