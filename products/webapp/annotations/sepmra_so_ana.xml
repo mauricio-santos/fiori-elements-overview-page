@@ -145,6 +145,35 @@
                         </PropertyValue>
                     </Record>
                 </Annotation>
+            </Annotations>
+
+            <!-- ========================== USER ========================== -->
+            <Annotations Target="SAP.SEPMRA_C_ALP_UserType">
+                
+                <!-- ################### HEADER INFO ################### -->
+                <Annotation Term="UI.HeaderInfo" >
+                    <Record Type="UI.HeaderInfoType">
+                        <PropertyValue Property="TypeName" String="{@i18n>user}"/>
+                        <PropertyValue Property="TypeNamePlural" String="{@i18n>users}"/>
+
+                        <!-- Card Title - Full Name -->
+                        <PropertyValue Property="Title">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Value" Path="FullName"/>
+                            </Record>
+                        </PropertyValue>
+
+                        <!-- Card Image -->
+                        <PropertyValue Property="ImageUrl" Path="PictureURL"/>
+
+                        <!-- Card Description - User ID -->
+                        <PropertyValue Property="Description">
+                            <Record Type="UI.DataField">
+                                <PropertyValue Property="Value" Path="UserId"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
 
             </Annotations>
         

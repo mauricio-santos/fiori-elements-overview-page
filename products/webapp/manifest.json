@@ -179,6 +179,15 @@
           "annotationPath": "com.sap.vocabularies.UI.v1.LineItem#LineItemSalesOrders",
           "selectionAnnotationPath": "com.sap.vocabularies.UI.v1.SelectionVariant#SelectionVariantSalesOrder"
         }
+      },
+      "Users-SO": {
+        "model": "sepmra_so_ana",
+        "template": "sap.ovp.cards.stack",
+        "settings": {
+          "title": "{{usersCardTitle}}",
+          "subTitle": "{{usersDescription}}",
+          "entitySet": "SEPMRA_C_ALP_User"
+        }
       }
     }
   },
